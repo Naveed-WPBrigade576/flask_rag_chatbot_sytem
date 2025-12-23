@@ -1,37 +1,156 @@
 <!doctype html>
-<html>
+<html lang="en">
+
 <head>
   <meta charset="utf-8">
-  <title>Flask Chatbot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WPBrigade Policy AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #343541;
+      --card-bg: #444654;
+      --input-bg: #40414f;
+      --text-color: #ececf1;
+      --text-secondary: #c5c5d2;
+      --border-color: #565869;
+      --accent-color: #10a37f;
+      --accent-hover: #1a7f64;
+      --nav-bg: #202123;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: var(--nav-bg) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 1rem 0;
+    }
+
+    .navbar-brand {
+      color: var(--text-color) !important;
+      font-weight: 600;
+      font-size: 1.25rem;
+    }
+
+    .navbar-text {
+      color: var(--text-secondary);
+    }
+
+    /* Cards and Forms */
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-color);
+    }
+
+    .form-control,
+    .form-select {
+      background-color: var(--input-bg);
+      border: 1px solid var(--border-color);
+      color: var(--text-color);
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      background-color: var(--input-bg);
+      border-color: var(--accent-color);
+      color: var(--text-color);
+      box-shadow: 0 0 0 0.25rem rgba(16, 163, 127, 0.25);
+    }
+
+    .form-label {
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background-color: var(--accent-color);
+      border-color: var(--accent-color);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-outline-secondary {
+      color: var(--text-secondary);
+      border-color: var(--border-color);
+    }
+
+    .btn-outline-secondary:hover {
+      background-color: var(--input-bg);
+      color: var(--text-color);
+      border-color: var(--text-color);
+    }
+
+    /* Alerts */
+    .alert-info {
+      background-color: rgba(62, 166, 255, 0.1);
+      border-color: rgba(62, 166, 255, 0.2);
+      color: #8ab4f8;
+    }
+
+    .alert-danger {
+      background-color: rgba(242, 63, 66, 0.1);
+      border-color: rgba(242, 63, 66, 0.2);
+      color: #f23f42;
+    }
+
+    .alert-success {
+      background-color: rgba(35, 165, 89, 0.1);
+      border-color: rgba(35, 165, 89, 0.2);
+      color: #23a559;
+    }
+
+    .btn-close {
+      filter: invert(1) grayscale(100%) brightness(200%);
+    }
+  </style>
 </head>
+
 <body>
-<nav class="navbar navbar-expand-lg navbar-light bg-light mb-4">
-  <div class="container">
-    <a class="navbar-brand" href="{{ url_for('login') }}">Flask Chatbot</a>
-    <div>
-      {% if session.get('email') %}
-        <span class="me-2">Hi, {{ session.get('email') }}</span>
-        <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('logout') }}">Logout</a>
-      {% else %}
-        <a class="btn btn-sm btn-primary" href="{{ url_for('login') }}">Login</a>
-      {% endif %}
+
+  <nav class="navbar navbar-expand-lg mb-5">
+    <div class="container">
+      <a class="navbar-brand" href="{{ url_for('login') }}">
+        <span style="color: var(--accent-color);">AI</span> Policy Assistant
+      </a>
+      <div class="d-flex align-items-center gap-3">
+        {% if session.get('email') %}
+        <span class="navbar-text d-none d-sm-inline">{{ session.get('email') }}</span>
+        <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('logout') }}">Sign Out</a>
+        {% else %}
+        <a class="btn btn-sm btn-primary" href="{{ url_for('login') }}">Sign In</a>
+        {% endif %}
+      </div>
     </div>
-  </div>
-</nav>
-<div class="container">
-  {% with messages = get_flashed_messages(with_categories=true) %}
+  </nav>
+
+  <div class="container">
+    {% with messages = get_flashed_messages(with_categories=true) %}
     {% if messages %}
-      {% for category, message in messages %}
-        <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
-          {{ message }}
-          <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-        </div>
-      {% endfor %}
+    {% for category, message in messages %}
+    <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+      {{ message }}
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+    {% endfor %}
     {% endif %}
-  {% endwith %}
-  {% block content %}{% endblock %}
-</div>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>

@@ -1,6 +1,6 @@
 # mail_utils.py
-from flask_mail import Mail, Message
-from itsdangerous import URLSafeTimedSerializer
+from flask_mail import Mail, Message               #flask_mail is flask extension for sending emails 
+from itsdangerous import URLSafeTimedSerializer    # secure token generation
 from flask import url_for
 mail = Mail()
 
@@ -21,3 +21,6 @@ def verify_token(app, token, max_age=3600):
     except Exception:
         return None
     return email
+
+
+

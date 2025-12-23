@@ -1,0 +1,126 @@
+Social Media Usage Policy
+2.7/WPBrigade/HR/Social Media Usage Policy
+WPBrigade – Human Resource Department
+
+
+Process Premise	
+The use of social media during office hours can negatively impact productivity, professionalism, and the focus required for essential tasks. To maintain a productive work environment and ensure adherence to company values, social media usage during office hours is strictly prohibited. This process also aims to protect client relationships and company confidentiality, aligning with the organizationʼs broader guidelines on social media profile updates and interactions.
+
+Purpose	
+The purpose of this process is to establish clear guidelines for team members responsible for social media use, ensuring that their activities align with company values and protect their reputation. It also aims to safeguard confidential information and ensure legal compliance in all online interactions. This process will promote a professional work culture in which personal activities do not interfere with work responsibilities.
+Scope	Department Responsible for the compliance of this process: All Staff
+Distribution List	All Departments
+Document Written	4th June 2024
+Reviewed and Written by:	Mr. Adnan Gill & Ms. Iqra Nazir
+Revision	
+Date of Release:	17th September 2025
+Process Description:
+Steps	Action By	Process Description
+1	HR	Communication and Acknowledgment:
+
+To ensure all employees are aware of and agree to the policy. The HR department will formally communicate the “no social media use” policy to all team members while onboarding the staff member:
+
+1: Policy Statement-Social Media Profile Updates
+
+2:   Social Media Usage Policy
+2	All Departments  Team	Team members/new joiners will be required to read the policy and sign an acknowledgment form stating they have understood and will comply with the guidelines
+3	All Departments  Team	The signed acknowledgment forms must be submitted to the HR department with the joining report when he/she is onboarded
+
+1: Policy Statement-Social Media Profile Updates
+
+2: Social Media Usage Policy
+4	IT Department	Technical Restrictions
+
+Purpose:
+
+To enforce the policy through technical controls that limit access to social media platforms during work hours.
+5	IT Department	Step 1:  
+
+The IT department will block access to all major social media platforms on company devices.
+
+Step 2:
+
+Network access to social media platforms via company VPN or Wi-Fi on personal devices will be restricted.
+
+Step 3:
+
+Exceptions to these restrictions will only be made for work-related purposes, as determined by management
+6	HR Department	Employee Awareness and Training
+
+Purpose:
+
+To ensure that employees understand the importance of the policy and its alignment with company goals.
+7	HR Department	Step 1: 
+
+The HR department will organize periodic training sessions to reinforce the importance of separating personal social media use from professional responsibilities.
+
+Step 2:
+
+The training will highlight key risks of social media misuse, such as accidental client interaction, breaches of confidentiality, and loss of productivity.
+8	IT Department	Monitoring and Compliance
+
+Purpose:
+
+To actively monitor employee compliance with the social media restrictions and ensure consistent application of the policy.
+9	IT/HR Department	Step 1:
+
+The IT team will conduct regular audits of network traffic to monitor any attempts to access social media platforms during working hours.
+
+Step 2:  
+
+HR will oversee social media profile updates by the company’s policies on confidentiality and professional representation
+
+Step 3:  
+
+Any deviations from the policy will be flagged for further review and corrective action.
+10	HR Department	Disciplinary Actions Purpose:
+
+To define clear consequences for non-compliance, ensuring accountability and maintaining the integrity of the policy.
+11	HR Department	Step 1: 
+
+Non-compliance will initially result in a formal verbal warning, emphasizing the seriousness of the violation.
+
+Step 2:
+
+Repeated or serious violations may result in more severe disciplinary actions, including temporary suspension or termination, depending on the nature of the breach
+12	HR Department	Review and Updates :
+
+Purpose:
+To maintain the relevance and effectiveness of the social media usage policy in the long term.
+13	HR Department	Step 1:  
+
+The HR department will review the policy periodically to ensure it is still aligned with organizational needs and external factors (e.g., new social media platforms or changing work dynamics).
+
+Step 2:
+
+Any updates or revisions to the policy will be communicated to all team members, who will be required to acknowledge the changes in writing
+
+
+
+
+
+
+
+Important Guidelines 	Multiple Social Media Accounts:
+
+Team members are permitted to maintain both personal and professional social media accounts, provided they adhere to the following guidelines. Clearly distinguish between personal and professional accounts by avoiding the use of company branding or identifiers on personal accounts.
+
+Interaction with Management and HR:
+
+Employees must not block or restrict company Management or HR personnel on any social media platform while employed at WPBrigade. Ensure professional and respectful interactions with Management and HR if engaging with their posts or profiles.
+
+No Interaction with WPBrigade Clients:
+
+Team members are prohibited from engaging with WPBrigade clients on social media platforms. This includes: Liking, commenting, or sharing posts from WPBrigade clients. Initiating or responding to direct messages from clients unless explicitly authorized by Management
+
+Client Additions:
+
+Do not send or accept friend/follow requests from WPBrigade clients on personal or professional social media accounts. Maintain professional boundaries by keeping client interactions within official company channels (e.g., email, Slack, project management tools).
+
+Confidentiality and Professionalism:
+
+Do not share or post any confidential company information, including project details, client information, or internal communications. Refrain from posting content that could harm WPBrigade’s reputation or reflect poorly on the company.
+
+Compliance and Accountability:
+
+Violation of these guidelines may result in disciplinary action, up to and including termination. If unsure about a specific action or post, consult with HR or Management before proceeding.

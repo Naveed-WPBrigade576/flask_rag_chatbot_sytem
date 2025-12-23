@@ -1,0 +1,82 @@
+WPBrigade Library Rules
+WPBrigade Library Rules
+
+1- Book Reading Hours
+
+Monday through Saturday: 01:30 PM- 02:30 PM.
+
+A break between 1:15 PM – 2: 15 PM will be observed on Fridays for Juma prayer.
+Entitlement for Usage
+A- For Reference: All WPBrigade employees can use library resources for reference or
+
+consultation.
+
+B– For Borrowing: Only permanent staff can borrow one book at a time from the library for a maximum period of 3 Days.
+
+C– For Members : Three Members can avail books at a time.
+
+Reservations
+A. Books lent to one member can be reserved by the others provided the person wishing to make a reservation has no outstanding books in his/her account as overdue.
+
+B. Upon return of a reserved book, a message (through email or Skype) will be sent to the member who placed the reservation request for that particular book. If the member fails to collect the books(s) within 1 day from the date of intimation; the reservation may be forfeited, and such book(s) may be placed on the shelves or issued to the next members in the reservation queue.
+
+C. To borrow a book the member will send an e.mail to hr@wpbrigade.com with the below mentioned points;
+
+Book Name
+Authors Name
+Borrowing Date
+Acknowledgement of returning Date
+Renewals.
+A book issued can be renewed on the due date for another term of 3 Days provided there is no reservation against it.
+
+Recalls.
+A book issued can be recalled before the due date if required urgently by someone for official need. Failure to respond promptly may lead to suspension of Library privileges.
+
+Reminder Notices
+Borrowers are strictly required to return the borrowed book(s) within the prescribed due date.
+
+The following follow-up mechanism will be adopted to ensure early returns:
+
+A. A due date reminder notice will be served to the member(s) one day prior to the due date.
+
+B. If the book(s) are not returned within the due date, the first friendly overdue notice will be served on the very next day of the due date which will follow three notices on a weekly basis.
+
+C. After the lapse of 1 Week, a fine recovery notice will be sent VIA Email/Skype intimating that the amount of fine accrued for the past three weeks on outstanding book(s) will be deducted from the borrower’s next month’s salary.
+
+D. After the lapse of one week, a final notice will be issued intimating that if the book(s) are not returned within 3 days of the issue of the final notice, the replacement cost of the book(s) shall be recovered from the employee.
+
+Damage/Loss of Borrowed Books
+The Books are original, limited edition and really expensive, so please take good care of the borrowed Books;
+
+A. Library resources shall be dealt with due care. Underlining, marking, folding, or tearing of pages from library items are strictly prohibited.
+
+B. In case of irreparable damage to the book or its loss, the replacement cost shall be recovered from the salary of the borrower. The replacement cost would be charged as double the current market price of the book.
+
+C. The word loss shall be taken to mean:
+
+(i) the loss of the book as declared by the borrower himself.
+
+(ii) a borrower’s inordinate delay (2 Weeks maximum) in returning the book inferred as result of reminders’ process.
+
+D. The physical condition of the book(s) should be checked while checking out. Mutilation of pages if found is to be brought to the notice of the bookkeeper. Otherwise, the borrower himself/herself shall be responsible for mutilation of the book if detected afterwards.
+
+Clearance.
+In all cases when employees leave the WPBrigade, they will return the book/books otherwise the Experience certificate/Last Salary will not be issued/paid to them.
+
+Books List for Borrowing
+
+Code	Books Titles	Author
+WPBB-0001	Rework	JASON FRIED & DAVID HEINEMEIER HANSSON
+WPBB-0002	TRIBAL LEADERSHIP	DAVE LOGAN, JOHN KING & HALEE FISCHER
+WPBB-0003	21 Lessons for the 21st Century	Yuval Noah Harari
+WPBB-0004	HONEST SEO	JASON HENNESSEY
+WPBB-0005	PHP 7 Zend Certification Study Guide	Andrew Beak
+WPBB-0006	Building Web Apps with WordPress	Brian Messenlehner & Jason Coleman
+WPBB-0007	Node.js for PHP Developers	Daniel Howard
+WPBB-0008	Learning JavaScript Design Patterns -Second Edition	Addy Osmani
+WPBB-0009	Test-Driven Development with PHP 8	Rainier Sarabia
+WPBB-0010	WordPress Plugin Development	Brad Williams, Justin Tadlock, John James Jacoby
+WPBB-0011	Modern Full-Stack Development	Frank Zammetti
+WPBB-0012	PHP 8 Objects, Patterns, and Practice	Matt Zandstra
+WPBB-0013	Learning JavaScript Design Patterns – First Edition	Addy Osmani
+WPBB-0014	Clean Code in PHP	Carsten Windler

@@ -1,0 +1,34 @@
+Attendance Marking SOP
+2.0/ HR/Attendance Marking
+WPBrigade – Human Resource Department
+
+Purpose	To enforce discipline around attendance and punctuality by clearly defining the reporting requirements for office check-in. 
+Scope	This SOP applies to all team members across all departments of WPBrigade.
+Distribution List	All Team Members
+Document Written	16th June 2025
+Reviewed by	Ms. Iqra Nazir & Mr. Adnan Gill
+Date of Release & Publication	16th June 2025
+Process Description
+Step	Action By	Process Description
+1	All Team Members	All employees are required to adhere to official working hours. Punctuality is essential for maintaining operational efficiency and team discipline.
+2	All Team Members	Mark attendance VIA  “Resource In”. Check In as Highlighted below.
+You may also punch in using the biometric machine installed at the entrance for your convenience.Note: To verify your check-in on the Resource In Portal, please allow at least 50 minutes after marking your attendance via the biometric panel, as the data syncs within this timeframe.Link: https://wpbrigade.resourceinn.com/#/core/login
+
+3	All Team Members	If the portal is unavailable, apply on the same day once access is restored, and add a Punch In request for the time missed.
+4	All Team Members	You can Check Out VIA the same link as shown in the image.
+
+5	All Team Members	Click on Break out when going on a break, clearly mentioning the reason:
+
+6	All Team Members	Click on Break In when coming back from the break, clearly mentioning the reason:
+
+7	All Team Members	Apply for Punch requests in the below-mentioned scenarios:1- If there is an internet or a system issue2- In case of missed check-ins3- In case of missed check-outs
+8	All Team Members	Apply for leaves/Half Leaves/WFH/Relaxation VIA Resource In
+
+
+Important Notes
+Marking attendance and submitting requests for Leaves, Short Leaves, Relaxation, Long Leaves, Work From Home, and Punch Corrections via the Resource In portal is mandatory for all team members. This is a standard process that must be followed by all without exception.
+This will be the primary source. 
+Non-adherence will result in disciplinary action such as salary deductions, warnings, or
+
+
+whatever the company deems necessary

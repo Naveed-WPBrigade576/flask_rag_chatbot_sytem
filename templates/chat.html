@@ -1,59 +1,375 @@
-{% extends "base.html" %}
-{% block content %}
-<div class="row justify-content-center">
-  <div class="col-md-8">
-    <h4>Chat with Bot</h4>
-    <div id="chat-box" style="height:400px; overflow:auto; border:1px solid #ddd; padding:10px; background:#f9f9f9;">
-      {% for role, content, created_at in history %}
-        <div><strong>({{ role }})</strong> {{ content|safe }}</div>
-      {% endfor %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WPBrigade Policy AI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.1/marked.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <style>
+    :root {
+      --bg-color: #343541;
+      --sidebar-color: #202123;
+      --chat-user-bg: #343541;
+      --chat-bot-bg: #444654;
+      --text-color: #ececf1;
+      --input-bg: #40414f;
+      --border-color: #565869;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* Main Chat Area */
+    #chat-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      max-width: 1000px;
+      margin: 0 auto;
+      width: 100%;
+      position: relative;
+    }
+
+    #messages {
+      flex: 1;
+      overflow-y: auto;
+      padding-bottom: 120px;
+      scroll-behavior: smooth;
+    }
+
+    .message-row {
+      width: 100%;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+      display: flex;
+      justify-content: center;
+      padding: 24px 0;
+    }
+
+    .message-row.user-row {
+      background: var(--chat-user-bg);
+    }
+
+    .message-row.bot-row {
+      background: var(--chat-bot-bg);
+    }
+
+    .message-content {
+      width: 90%;
+      max-width: 800px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    .user-avatar {
+      background: #5436DA;
+      color: white;
+    }
+
+    .bot-avatar {
+      background: #10a37f;
+      color: white;
+    }
+
+    .message-text {
+      flex: 1;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    /* Markdown Styles */
+    .message-text p {
+      margin-top: 0;
+      margin-bottom: 1em;
+    }
+
+    .message-text h1,
+    .message-text h2,
+    .message-text h3 {
+      margin-top: 1em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .message-text ul,
+    .message-text ol {
+      margin-bottom: 1em;
+      padding-left: 20px;
+    }
+
+    .message-text code {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    .message-text pre code {
+      background: transparent;
+      padding: 0;
+    }
+
+    .message-text pre {
+      background: #000;
+      padding: 15px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+
+    /* Input Area */
+    #input-area {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(180deg, rgba(53, 53, 65, 0), var(--bg-color) 40%);
+      padding: 40px 0 20px;
+    }
+
+    #input-container {
+      max-width: 800px;
+      margin: 0 auto;
+      width: 90%;
+      position: relative;
+    }
+
+    #user-input {
+      width: 100%;
+      background: var(--input-bg);
+      border: 1px solid rgba(32, 33, 35, 0.5);
+      color: white;
+      border-radius: 12px;
+      padding: 16px 45px 16px 16px;
+      font-family: inherit;
+      font-size: 16px;
+      resize: none;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      outline: none;
+    }
+
+    #user-input:focus {
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    #send-btn {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      background: transparent;
+      border: none;
+      color: #8e8ea0;
+      cursor: pointer;
+      padding: 5px;
+      border-radius: 4px;
+      transition: color 0.2s;
+    }
+
+    #send-btn:hover {
+      color: #d9d9e3;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    #send-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* Loading dot animation based on ChatGPT style */
+    .typing-cursor::after {
+      content: "▋";
+      animation: blink 1s step-start infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="chat-container">
+    <div style="position: absolute; top: 20px; right: 20px; z-index: 100;">
+      <a href="{{ url_for('logout') }}" style="text-decoration: none;">
+        <button style="
+          background: rgba(255, 255, 255, 0.1); 
+          border: 1px solid rgba(255, 255, 255, 0.2); 
+          color: #ececf1; 
+          padding: 8px 16px; 
+          border-radius: 6px; 
+          cursor: pointer; 
+          font-family: inherit; 
+          font-size: 14px;
+          transition: all 0.2s;">
+          Logout
+        </button>
+      </a>
+    </div>
+    <div id="messages">
+      <!-- Welcome Message -->
+      <div class="message-row bot-row">
+        <div class="message-content">
+          <div class="avatar bot-avatar">AI</div>
+          <div class="message-text">
+            <p>Hello! I am your Policy Assistant. Ask me anything about company guidelines, leave policies, or office
+              rules.</p>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <div class="mt-3 input-group">
-      <input id="message-input" type="text" class="form-control" placeholder="Type message...">
-      <button id="send-btn" class="btn btn-primary">Send</button>
+    <div id="input-area">
+      <div id="input-container">
+        <input id="user-input" type="text" placeholder="Send a message..." autocomplete="off" />
+        <button id="send-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+          </svg>
+        </button>
+      </div>
     </div>
   </div>
-</div>
 
-
-
-<script>
-const sendBtn = document.getElementById("send-btn");
-const input = document.getElementById("message-input");
-const box = document.getElementById("chat-box");
-
-async function sendMessage(){
-  const msg = input.value.trim();
-  if(!msg) return;
-  const userDiv = document.createElement("div");
-  userDiv.innerHTML = `<strong>(user)</strong> ${msg}`;
-  box.appendChild(userDiv);
-  input.value = "";
-  box.scrollTop = box.scrollHeight;
-
-  try{
-    const res = await fetch("/api/chat", {
-      method: "POST",
-      headers: {"Content-Type":"application/json"},
-      body: JSON.stringify({message: msg})
+  <script>
+    marked.setOptions({
+      gfm: true,
+      breaks: true,
+      highlight: function (code, lang) {
+        if (lang && hljs.getLanguage(lang)) {
+          return hljs.highlight(code, { language: lang }).value;
+        }
+        return hljs.highlightAuto(code).value;
+      }
     });
-    const data = await res.json();
-    const botDiv = document.createElement("div");
-    if(data.reply) botDiv.innerHTML = `<strong>(bot)</strong> ${data.reply}`;
-    else botDiv.innerHTML = `<strong>(bot)</strong> Error: ${data.error||'No reply'}`;
-    box.appendChild(botDiv);
-    box.scrollTop = box.scrollHeight;
-  }catch(e){
-    const botDiv = document.createElement("div");
-    botDiv.innerHTML = `<strong>(bot)</strong> Network error.`;
-    box.appendChild(botDiv);
-    box.scrollTop = box.scrollHeight;
-    console.error(e);
-  }
-}
 
-sendBtn.addEventListener("click", sendMessage);
-input.addEventListener("keydown", (e)=>{ if(e.key === 'Enter') sendMessage(); });
-</script>
-{% endblock %}
+    const messages = document.getElementById("messages");
+    const input = document.getElementById("user-input");
+    const sendBtn = document.getElementById("send-btn");
+
+    function appendMessage(role, text) {
+      const isBot = role === "bot";
+      const rowDiv = document.createElement("div");
+      rowDiv.className = `message-row ${isBot ? "bot-row" : "user-row"}`;
+
+      const contentDiv = document.createElement("div");
+      contentDiv.className = "message-content";
+
+      const avatar = document.createElement("div");
+      avatar.className = `avatar ${isBot ? "bot-avatar" : "user-avatar"}`;
+      avatar.innerText = isBot ? "AI" : "You";
+
+      const textDiv = document.createElement("div");
+      textDiv.className = "message-text";
+
+      // If user, simple text. If bot, we might stream.
+      if (!isBot) {
+        textDiv.innerText = text;
+      } else {
+        textDiv.innerHTML = ""; // Will be filled by markdown
+      }
+
+      contentDiv.appendChild(avatar);
+      contentDiv.appendChild(textDiv);
+      rowDiv.appendChild(contentDiv);
+      messages.appendChild(rowDiv);
+      messages.scrollTop = messages.scrollHeight;
+
+      return textDiv; // Return text container for streaming
+    }
+
+    async function sendMessage() {
+      const query = input.value.trim();
+      if (!query) return;
+      input.value = "";
+
+      // 1. Show user message
+      appendMessage("user", query);
+
+      // 2. Create bot placeholder
+      const botTextDiv = appendMessage("bot", "");
+      botTextDiv.classList.add("typing-cursor");
+
+      let fullReply = "";
+
+      try {
+        const response = await fetch("/stream", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query })
+        });
+
+        const reader = response.body.getReader();
+        const decoder = new TextDecoder("utf-8");
+
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          const chunk = decoder.decode(value);
+          const lines = chunk.split("\n\n").filter(Boolean);
+
+          for (let line of lines) {
+            if (line === "data: [DONE]") {
+              botTextDiv.classList.remove("typing-cursor");
+              return;
+            }
+            if (line.startsWith("data: ")) {
+              const jsonStr = line.replace("data: ", "");
+              try {
+                const data = JSON.parse(jsonStr);
+                if (data.text) {
+                  fullReply += data.text;
+                  // Update innerHTML with parsed Markdown
+                  botTextDiv.innerHTML = marked.parse(fullReply);
+
+                  // Re-highlight code blocks
+                  botTextDiv.querySelectorAll("pre code").forEach((block) => {
+                    hljs.highlightElement(block);
+                  });
+                  messages.scrollTop = messages.scrollHeight;
+                }
+              } catch (e) {
+                console.error("Error parsing JSON:", e);
+              }
+            }
+          }
+        }
+      } catch (err) {
+        botTextDiv.innerText = "Error: " + err.message;
+        botTextDiv.classList.remove("typing-cursor");
+      }
+    }
+
+    sendBtn.addEventListener("click", sendMessage);
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") sendMessage();
+    });
+  </script>
+</body>
+
+</html>

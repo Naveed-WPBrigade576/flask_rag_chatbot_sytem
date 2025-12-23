@@ -1,0 +1,24 @@
+Device Policy
+Device management is a critical aspect of our reliability. This policy helps ensure that devices are secure, up-to-date, and compliant with WPBrigade  policies, with the goal of protecting the corporate network and data from unauthorized access.
+
+As we support remote and hybrid workforces, it’s more important than ever to go around with device policy to protect and secure resources and data on any device.
+
+The details of the policy are as follows:
+
+Connect his/her personal USB or External Hard Drive or Other Data Storage Device, laptops to system or network.
+Save his/her personal data/documents/software on the office assigned computers. If a user puts his/her data on an official laptop/device and if that laptop/system is taken from the user by the company for any reason then the company will not be responsible for data loss.
+Take out any software of the employer on CD / USB Drive / External Hard Drive / Other Data Storage Device or by other means of electronic transmission of data including e-mail, out of the office premises. One can carry an official laptop along with him/her after manager’s approval.
+Any kind of streaming (Video / Audio) is strictly prohibited including the software which is used to search such kinds of media apart from during lunch break.
+For handling of official devices, accountability in following cases will be associated as mentioned below respectively:
+
+In case of Theft:
+FIR initiation in respective police stations should be done within 24 hours of the theft activity and a copy of FIR will be submitted to HR on the very next working day.
+Replacement of device will be issued subject to its availability in IT stock.
+In case of Technical Fault:
+IT will be taking proper backup and provide temporary replacement subject to its availability in IT stock and claim warranty (if applicable) for affected device.
+In case of Natural Disaster:
+IT will be taking proper backup and provide temporary replacement subject to its availability in IT stock and claim warranty (if applicable) for affected device.
+In case of Negligence:
+6 months will be the minimum usage life of accessories like hands free, headphones, USB cables, Android accessories, laptop chargers etc so that we can minimize the misuse and frequent request from users to replace any such faulty or malfunctioning device/s.
+
+Penalty will be imposed on the employee. Proportion of the penalty will be decided on a case to case basis.

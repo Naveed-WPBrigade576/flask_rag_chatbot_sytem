@@ -1,0 +1,39 @@
+SOP for Daily Standup and Meeting Room Protocol
+2.2 WPBrigade/HR/SOP for Attending Standups and Meetings
+Purpose	To define a clear structure for daily standups and the use of meeting rooms to maintain professionalism and minimize floor-level disruptions.
+Scope	This Policy applies to all at WPBrigade.
+Distribution List	CEO, COO, Mgt. Team, Team Leads & PM’s
+Document Written	11th July 2025
+Prepared by	Mr. Adnan Gill
+Version	1
+Date of Release & Publication	
+Daily Standup Guidelines
+Sr. No	Action	Description
+1	Timing and Duration	Standups will be held at a fixed time daily.
+
+Duration must not exceed 15 minutes.
+2	Location	Standups should be held in the designated meeting room (or assigned area) to avoid disrupting others working on the floor.
+3	Agenda	Each participant answers three focused points:
+
+What I did yesterday.
+
+What I will do today.
+
+Any blockers/issues.
+No deep-dive discussions—those should be taken offline after the standup.
+4	Participation	All team members must be present and on time.
+
+Remote participants should join via the set platform (Zoom, Slack, Meet, etc.) and be ready at the scheduled time.
+5	Facilitation	Team Lead (or rotating facilitator e.g. PM) ensures the meeting stays structured and within time.
+Client Meeting Protocol
+Rule	Details
+Client Meeting Location	All client meetings must be held in designated meeting rooms.
+Use of Personal Desks	Personal desks must not be used for any client meetings.
+Purpose of Meeting Rooms	Created for professional, confidential, and interruption-free discussions.
+Compliance
+Responsibility	Details
+Team Leads	Ensure team adherence to standup timing and meeting room usage.
+HR Department	Will monitor compliance and handle any repeated deviations appropriately.
+1- Kindly check the availability of the Meeting Room before moving. 
+
+2- Reservation of the meeting room is necessary if there is an unscheduled or unplanned meeting3- This SOP will be periodically reviewed and updated as needed.
